@@ -1,0 +1,11 @@
+{
+    "bienvenida": "Bienvenido al sistema de reserva de salas.",
+    "pedir_fecha": "Ingrese una fecha (dd/mm/aa): ",
+    "fecha_invalida": "Fecha inválida. Debe ser un día hábil y usar el formato dd/mm/aa.",
+    "pedir_horario": "Ingrese un horario entre las 8 y las 22 horas: ",
+    "horario_invalido": "Horario inválido.",
+    "sin_disponibilidad": "No hay salas disponibles para esa fecha y horario.",
+    "ofrecer_alternativa": "Se encontró una alternativa.",
+    "confirmada": "La reserva fue realizada correctamente.",
+    "cancelada": "Reserva cancelada."
+}
